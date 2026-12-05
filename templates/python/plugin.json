@@ -3,7 +3,7 @@
   "name":        "My Plugin",
   "version":     "0.1.0",
   "vendor":      "Example",
-  "description": "Starter Python plugin generated from the MTE Python plugin template.",
+  "description": "Starter Python plugin generated from the OctoEdit Python plugin template.",
   "apiVersion":  1,
   "entry":       "python",
   "module":      "main",
