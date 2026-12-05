@@ -1,0 +1,13 @@
+{
+    "id":         "org.mte.helloworld",
+    "name":       "Hello World",
+    "version":    "1.0.1",
+    "vendor":     "OctoEdit",
+    "description": "Minimal sample plugin demonstrating the plugin API.",
+    "apiVersion": 1,
+    "order":      600,
+    "entry":      "native",
+    "menus": [
+        { "title": "Plugins", "barPriority": 570, "itemPriority": 100 }
+    ]
+}

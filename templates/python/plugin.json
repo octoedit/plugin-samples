@@ -1,0 +1,15 @@
+{
+  "id":          "com.example.myplugin",
+  "name":        "My Plugin",
+  "version":     "0.1.0",
+  "vendor":      "Example",
+  "description": "Starter Python plugin generated from the MTE Python plugin template.",
+  "apiVersion":  1,
+  "entry":       "python",
+  "module":      "main",
+  "pyRequires":  [],
+  "order":       1000,
+  "menus": [
+    { "title": "Plugins", "barPriority": 570, "itemPriority": 1000 }
+  ]
+}

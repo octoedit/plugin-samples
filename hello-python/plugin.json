@@ -1,0 +1,14 @@
+{
+  "id":          "org.mte.helloPython",
+  "name":        "Hello (Python)",
+  "version":     "1.0.1",
+  "vendor":      "OctoEdit",
+  "description": "Sample Python plugin: commands, editor access, a dock panel and a Preferences page.",
+  "apiVersion":  1,
+  "entry":       "python",
+  "module":      "main",
+  "order":       900,
+  "menus": [
+    { "title": "Plugins", "barPriority": 570, "itemPriority": 100 }
+  ]
+}

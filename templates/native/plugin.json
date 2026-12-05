@@ -1,0 +1,13 @@
+{
+    "id":         "com.example.myplugin",
+    "name":       "My Plugin",
+    "version":    "0.1.0",
+    "vendor":     "Example",
+    "description": "Starter plugin generated from the MTE plugin template.",
+    "apiVersion": 1,
+    "order":      1000,
+    "entry":      "native",
+    "menus": [
+        { "title": "Plugins", "barPriority": 570, "itemPriority": 1000 }
+    ]
+}
